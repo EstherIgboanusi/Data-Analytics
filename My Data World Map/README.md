@@ -51,7 +51,7 @@ week1/my_data_world_map.ipynb
 
 ## Author
 
-Student: Oti Edema  
+Student: Esther Igboanusi  
 Programme: Inferaq Academy Data Analytics Professional Programme  
 Project: Week 1 — My Data World Map
 
