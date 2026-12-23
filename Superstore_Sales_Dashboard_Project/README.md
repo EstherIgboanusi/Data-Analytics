@@ -12,7 +12,7 @@ A collaborative Superstore sales analysis and dashboard project, combining sales
 
 ![Superstore Sales Performance Dashboard](Dashboard/Superstore_Dashboard_Final.png)
 
-[Open the Excel dashboard and underlying PivotTables](Dashboard/Superstore_Sales_Dashboard_Rebuilt.xlsx)
+[Open the Excel dashboard and underlying PivotTables](Dashboard/SuperStore_Sales_Dashboard.xlsx
 
 ### Headline results
 
